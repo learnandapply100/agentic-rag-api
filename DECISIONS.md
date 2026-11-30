@@ -1,7 +1,7 @@
 # Decisions
 
 One row, one decision. Week 1 was retrieval; this week is the agent and its boundary. By
-Week 5 this file explains the decisions you made across the whole bootcamp.
+Week 5 this file will explain decisions made across the whole bootcamp.
 
 ## Agentic search, week 2
 
