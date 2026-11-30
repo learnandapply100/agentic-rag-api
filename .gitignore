@@ -1,0 +1,16 @@
+# Secrets: never commit your API keys
+.env
+
+# Local environment and build output
+.venv/
+__pycache__/
+*.pyc
+
+# On-disk vector index (rebuilt on first run)
+qdrant_storage/
+
+# macOS
+.DS_Store
+
+#Miscellaneous
+My-Instructions.md
