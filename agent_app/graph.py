@@ -1,10 +1,8 @@
 """Stage 3: the agent loop, built from scratch with LangGraph.
 
-YOUR CODE GOES HERE. `should_continue` and `build_agent_graph` raise NotImplementedError.
-
 This is the Session 4 notebook, Task 2 and Task 5 — the ReAct loop as an explicit graph.
-`AgentState`, the system prompt, and the model name are given. The two things you write are
-the router (the one real decision in any agent) and the graph that wires it together.
+`AgentState`, the system prompt, and the model name are given. The router (the one real decision in any agent) 
+and the graph that wires it together are implemented here
 """
 
 from typing import Annotated, Literal, TypedDict
