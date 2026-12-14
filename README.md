@@ -4,7 +4,7 @@ An agentic-RAG search service. A LangGraph agent, built by hand, answers questio
 
 This is AI Makerspace Technical Challenge 2. It follows [rag-from-scratch](https://github.com/learnandapply100/rag-from-scratch) (Challenge 1), where retrieval ran before every answer from the terminal. Here retrieval is a tool the agent *chooses* to call, and the whole loop sits behind a FastAPI endpoint.
 
-> ⚠️ A learning project, not a production service: Qdrant runs embedded on disk, single process, with no auth, rate limiting or deployment.
+> ⚠️ Not a production service: Qdrant runs embedded on disk, single process, with no auth, rate limiting or deployment.
 
 ## What it does
 
